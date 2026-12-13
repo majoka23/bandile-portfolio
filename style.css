@@ -307,3 +307,24 @@ footer p {
         font-size: 18px;
     }
 }
+
+.project-card {
+    padding: 30px;
+}
+
+.project-info h3 {
+    margin-bottom: 12px;
+}
+
+.project-info p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.projects-container {
+    align-items: stretch;
+}
+
+.section {
+    scroll-margin-top: 110px;
+}
