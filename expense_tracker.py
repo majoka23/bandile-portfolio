@@ -19,7 +19,7 @@
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "✅ Success! Added Transport for R120.\n"
+      "Success! Added Transport for R120.\n"
      ]
     }
    ],
@@ -45,7 +45,7 @@
     "            \n",
     "        writer.writerow([date, category, amount])\n",
     "        \n",
-    "    print(f\"✅ Success! Added {category} for R{amount}.\")\n",
+    "    print(f\"Success! Added {category} for R{amount}.\")\n",
     "\n",
     "\n",
     "add_expense()"
@@ -61,7 +61,7 @@
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "💰 Total Spent: R350.50\n"
+      "Total Spent: R350.50\n"
      ]
     }
    ],
@@ -82,7 +82,7 @@
     "                # The amoun\n",
     "                total += float(row[2])\n",
     "                \n",
-    "        print(f\"💰 Total Spent: R{total:.2f}\")\n",
+    "        print(f\"Total Spent: R{total:.2f}\")\n",
     "        \n",
     "    except FileNotFoundError:\n",
     "        print(\"No expenses found yet. Add an expense first!\")\n",
@@ -122,7 +122,7 @@
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "✅ Success! Added Dats for R350.\n",
+      "Success! Added Dats for R350.\n",
       "\n",
       "--- EXPENSE TRACKER ---\n",
       "1. Add an Expense\n",
@@ -141,7 +141,7 @@
      "name": "stdout",
      "output_type": "stream",
      "text": [
-      "💰 Total Spent: R700.50\n",
+      "Total Spent: R700.50\n",
       "\n",
       "--- EXPENSE TRACKER ---\n",
       "1. Add an Expense\n",
